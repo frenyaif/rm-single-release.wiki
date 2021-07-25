@@ -5,4 +5,4 @@
 
 ---
 
-[[Instalasi **RekamMedis-Single**|Instalasi RekamMedis-Single]]
+[[Instalasi RekamMedis-Single|Instalasi RekamMedis-Single]]

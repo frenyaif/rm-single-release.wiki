@@ -10,8 +10,8 @@ Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masa
 
 - [[Persyaratan komputer (atau laptop)|Persyaratan komputer]]
 - [[Persyaratan sistem operasi|Persyaratan sistem operasi]]
-- [[Instalasi **RekamMedis-Single**|Instalasi RekamMedis-Single]]
-- [[Pembaruan **RekamMedis-Single**|Pembaruan RekamMedis-Single]]
+- [[Instalasi RekamMedis-Single|Instalasi RekamMedis-Single]]
+- [[Pembaruan RekamMedis-Single|Pembaruan RekamMedis-Single]]
 <!-- - [[Impor data]]
 - [[Perawatan data]]
 - [[Pelaporan masalah]]

@@ -16,4 +16,4 @@ Untuk membuka **RekamMedis-Single** kembali, anda cukup melakukan tahap 3.
 
 ---
 
-[[Pembaruan **RekamMedis-Single**|Pembaruan RekamMedis-Single]]
+[[Pembaruan RekamMedis-Single|Pembaruan RekamMedis-Single]]
