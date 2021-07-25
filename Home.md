@@ -9,10 +9,10 @@ Dokumentasi **RekamMedis-Single** terbagi menjadi dua pokok bahasan, aplikasi da
 Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masalah teknis.
 
 - [[Persyaratan komputer (atau laptop)|Persyaratan komputer]]
-<!-- - [[Persyaratan sistem operasi]]
-- [[Instalasi **RekamMedis-Single**]]
-- [[Pembaruan **RekamMedis-Single**]]
-- [[Impor data]]
+- [[Persyaratan sistem operasi|Persyaratan sistem operasi]]
+- [[Instalasi **RekamMedis-Single**|Instalasi RekamMedis-Single]]
+- [[Pembaruan **RekamMedis-Single**|Pembaruan RekamMedis-Single]]
+<!-- - [[Impor data]]
 - [[Perawatan data]]
 - [[Pelaporan masalah]]
 
@@ -28,8 +28,8 @@ Meliputi data, alur proses, hingga pemanfaatannya.
   - [[Pemeriksaan|]]
   - [[Diagnosis|]]
   - [[Resep|]]
-- [[Cetakan|]]
+- [[Cetakan|]] -->
 
 ---
 
-Jika dokumentasi ini belum cukup menyuguhkan informasi yang anda harapkan, anda juga bisa memanfaatkan ruang diskusi yang tersedia di [sini](https://github.com/frenyaif/rm-single-release/discussions). -->
+Jika dokumentasi ini belum cukup menyuguhkan informasi yang anda harapkan, anda juga bisa memanfaatkan ruang diskusi yang tersedia di [sini](https://github.com/frenyaif/rm-single-release/discussions).
