@@ -1,8 +1,10 @@
+## Dokumentasi RekamMedis-Single
+
 > _Sebelum anda melanjutkan membaca dokumentasi ini, pastikan anda telah membaca pengenalan singkat **RekamMedis-Single** di [sini](https://github.com/frenyaif/rm-single-release)._
 
 Dokumentasi **RekamMedis-Single** terbagi menjadi dua pokok bahasan, aplikasi dan sistem informasi.
 
-## Aplikasi
+### Aplikasi
 
 Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masalah teknis.
 
@@ -14,7 +16,7 @@ Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masa
 - [[Perawatan data]]
 - [[Pelaporan masalah]]
 
-## Sistem Informasi
+### Sistem Informasi
 
 Meliputi data, alur proses, hingga pemanfaatannya.
 
