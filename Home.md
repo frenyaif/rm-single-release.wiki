@@ -1,1 +1,35 @@
-Welcome to the rm-single-release wiki!
+# Dokumentasi RekamMedis-Single
+
+> _Sebelum anda melanjutkan membaca dokumentasi ini, pastikan anda telah membaca pengenalan singkat **RekamMedis-Single** di [sini](https://github.com/frenyaif/rm-single-release)._
+
+Dokumentasi **RekamMedis-Single** terbagi menjadi dua pokok bahasan, aplikasi dan sistem informasi.
+
+## Aplikasi
+
+Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masalah teknis.
+
+- [[Persyaratan komputer (atau laptop)|Persyaratan komputer]]
+<!-- - [[Persyaratan sistem operasi]]
+- [[Instalasi **RekamMedis-Single**]]
+- [[Pembaruan **RekamMedis-Single**]]
+- [[Impor data]]
+- [[Perawatan data]]
+- [[Pelaporan masalah]]
+
+## Sistem Informasi
+
+Meliputi data, alur proses, hingga pemanfaatannya.
+
+- [[Akun|]]
+- [[Profil|]]
+- [[Pasien|]]
+- [[Kunjungan|]]
+  - [[Anamnesis|]]
+  - [[Pemeriksaan|]]
+  - [[Diagnosis|]]
+  - [[Resep|]]
+- [[Cetakan|]]
+
+---
+
+Jika dokumentasi ini belum cukup menyuguhkan informasi yang anda harapkan, anda juga bisa memanfaatkan ruang diskusi yang tersedia di [sini](https://github.com/frenyaif/rm-single-release/discussions). -->

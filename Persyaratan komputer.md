@@ -1,0 +1,1 @@
+# Persyaratan komputer (atau laptop)
