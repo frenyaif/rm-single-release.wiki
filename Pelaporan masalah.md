@@ -33,3 +33,7 @@ Jika terjadi kendala demikian, anda bisa melaporkannya secara manual dengan taha
 1. Buka menu utama, dan klik menu "Laporkan Masalah".
 2. Anda akan diarahkan pada halaman Github Issue, mirip dengan langkah pada pelaporan masalah teknis di atas.
 3. Lengkapi isian. Jika sudah, tekan tombol "Submit new issue".
+
+---
+
+[[Pengajuan optimalisasi atau fitur|Pengajuan optimalisasi atau fitur]]

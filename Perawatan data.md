@@ -24,3 +24,7 @@ Pemulihan data adalah mengembalikan data yang sebelumnya sudah disimpan di tempa
 3. **RekamMedis-Single** akan memproses berkas yang dipilih, tunggu hingga selesai.
 4. Setelah selesai, Muat Ulang.
    [[https://github.com/frenyaif/rm-single-release/blob/main/asset/restore2.png|alt=restore]]
+
+---
+
+[[Pelaporan masalah|Pelaporan masalah]]

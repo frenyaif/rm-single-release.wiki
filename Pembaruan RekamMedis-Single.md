@@ -11,3 +11,7 @@ Untuk melakukan pembaruan, klik indikator berwarna hijau sebelah kiri bawah, lal
 Jika komputer anda tidak terhubung dengan internet, maka akan muncul indikator berwarna merah. Namun tidak perlu khawatir, sebab indikator tersebut tidak mempengaruhi kinerja sistem pada **RekamMedis-Single**.
 
 [[https://github.com/frenyaif/rm-single-release/blob/main/asset/auto-updater3.png|alt=auto-updater]]
+
+---
+
+[[Impor data|Impor data]]

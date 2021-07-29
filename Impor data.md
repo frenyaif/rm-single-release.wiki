@@ -31,3 +31,7 @@ Jika data pada berkas sudah dipenuhi, ikuti langkah berikut untuk melakukan impo
 Anda dapat melakukan impor berkali-kali, terutama jika mendapati kesalahan data untuk diperbaiki dan melakukan impor lagi. Namun perlu diperhatikan, bahwa **RekamMedis-Single** tidak melakukan validasi apapun untuk menghindari "satu" data pasien tersimpan lebih dari sekali. **RekamMedis-Single** lebih mengutamakan menyediakan No RM baru jika terdapat No RM yang sama yang telah masuk terlebih dahulu. **RekamMedis-Single** selalu mengasumsikan setiap baris data pasien yang ada di berkas .xlsx adalah berbeda.
 
 Sehingga, sebelum benar-benar akan melakukan impor data, pastikan anda telah melakukan validasi data pada berkas semaksimal mungkin.
+
+---
+
+[[Perawatan data|Perawatan data]]

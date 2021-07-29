@@ -12,13 +12,16 @@ Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masa
 - [[Persyaratan sistem operasi|Persyaratan sistem operasi]]
 - [[Instalasi RekamMedis-Single|Instalasi RekamMedis-Single]]
 - [[Pembaruan RekamMedis-Single|Pembaruan RekamMedis-Single]]
-<!-- - [[Impor data]]
-- [[Perawatan data]]
-- [[Pelaporan masalah]]
+- [[Impor data|Impor data]]
+- [[Perawatan data|Perawatan data]]
+- [[Pelaporan masalah|Pelaporan masalah]]
+- [[Pengajuan optimalisasi atau fitur|Pengajuan optimalisasi atau fitur]]
 
 ### Sistem Informasi
 
-Meliputi data, alur proses, hingga pemanfaatannya.
+_dalam proses penulisan..._
+
+<!-- Meliputi data, alur proses, hingga pemanfaatannya.
 
 - [[Akun|]]
 - [[Profil|]]
