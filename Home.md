@@ -19,19 +19,18 @@ Meliputi teknis aplikasi, dari persyaratan perangkat keras hingga pelaporan masa
 
 ### Sistem Informasi
 
-_dalam proses penulisan..._
+Meliputi data, alur proses, hingga pemanfaatannya.
 
-<!-- Meliputi data, alur proses, hingga pemanfaatannya.
-
-- [[Akun|]]
-- [[Profil|]]
-- [[Pasien|]]
-- [[Kunjungan|]]
-  - [[Anamnesis|]]
-  - [[Pemeriksaan|]]
-  - [[Diagnosis|]]
-  - [[Resep|]]
-- [[Cetakan|]] -->
+- [[Akun|Akun]]
+- [[Profil|Profil]]
+- [[Pasien|Pasien]]
+- [[Kunjungan|Kunjungan]]
+  - [[Anamnesis|Kunjungan]]
+  - [[Pemeriksaan|Pemeriksaan]]
+  - [[Diagnosis|Diagnosis]]
+  - [[Resep|Resep]]
+- [[Cetakan|Cetakan]]
+- [[Riwayat Medis|Riwayat Medis]]
 
 ---
 
